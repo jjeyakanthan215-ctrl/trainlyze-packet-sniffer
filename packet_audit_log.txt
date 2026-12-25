@@ -1,0 +1,97 @@
+=== Trainlyze Cyber Security Task 1: Packet Analysis Audit Log (Windows) ===
+Capture Time: 2026-12-25 16:54:18
+----------------------------------------------------------------------
+
+[Packet #1] ETH: 20:24:DA:6F:A1:73 -> 01:00:5E:4D:4D:4D | IPv4: 172.18.22.161 -> 224.77.77.77 | TTL: 1 | Proto: UDP (17)
+   UDP: 63820 -> 12177 | Length: 121
+
+[Packet #2] ETH: 20:24:DA:6F:A1:73 -> 01:00:5E:4D:4D:4D | IPv4: 172.18.22.161 -> 224.77.77.77 | TTL: 1 | Proto: UDP (17)
+   UDP: 63820 -> 12177 | Length: 121
+
+[Packet #3] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 61822 -> 53 | Seq: 696104863 | Ack: 0 | Flags: S
+
+[Packet #4] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 62187 -> 53 | Seq: 1769558684 | Ack: 0 | Flags: S
+
+[Packet #5] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919033 | Ack: 0 | Flags: S
+
+[Packet #6] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 61822 | Seq: 1630218614 | Ack: 696104864 | Flags: SA
+
+[Packet #7] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 61822 -> 53 | Seq: 696104864 | Ack: 1630218615 | Flags: A
+
+[Packet #8] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 62187 | Seq: 1654904618 | Ack: 1769558685 | Flags: SA
+
+[Packet #9] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 61822 -> 53 | Seq: 696104864 | Ack: 1630218615 | Flags: PA
+
+[Packet #10] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 62187 -> 53 | Seq: 1769558685 | Ack: 1654904619 | Flags: A
+
+[Packet #11] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 61822 -> 53 | Seq: 696104866 | Ack: 1630218615 | Flags: PA
+
+[Packet #12] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 62187 -> 53 | Seq: 1769558685 | Ack: 1654904619 | Flags: PA
+
+[Packet #13] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 62187 -> 53 | Seq: 1769558687 | Ack: 1654904619 | Flags: PA
+
+[Packet #14] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402139 | Ack: 2237919034 | Flags: SA
+
+[Packet #15] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919034 | Ack: 4173402140 | Flags: A
+
+[Packet #16] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919034 | Ack: 4173402140 | Flags: PA
+
+[Packet #17] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919036 | Ack: 4173402140 | Flags: PA
+
+[Packet #18] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 61822 | Seq: 1630218615 | Ack: 696104866 | Flags: A
+
+[Packet #19] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 61822 | Seq: 1630218615 | Ack: 696104915 | Flags: A
+
+[Packet #20] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 62187 | Seq: 1654904619 | Ack: 1769558687 | Flags: A
+
+[Packet #21] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 62187 | Seq: 1654904619 | Ack: 1769558736 | Flags: A
+
+[Packet #22] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402140 | Ack: 2237919036 | Flags: A
+
+[Packet #23] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402140 | Ack: 2237919085 | Flags: A
+
+[Packet #24] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402140 | Ack: 2237919085 | Flags: PA
+
+[Packet #25] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 61822 | Seq: 1630218615 | Ack: 696104915 | Flags: PA
+
+[Packet #26] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 62187 | Seq: 1654904619 | Ack: 1769558736 | Flags: PA
+
+[Packet #27] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919085 | Ack: 4173402141 | Flags: A
+
+[Packet #28] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402141 | Ack: 2237919085 | Flags: PA
+
+[Packet #29] ETH: 20:24:DA:6F:A1:73 -> 16:19:2D:EC:FA:A4 | IPv4: 172.18.22.161 -> 172.18.22.145 | TTL: 128 | Proto: TCP (6)
+   TCP: 54738 -> 53 | Seq: 2237919085 | Ack: 4173402207 | Flags: FA
+
+[Packet #30] ETH: 16:19:2D:EC:FA:A4 -> 20:24:DA:6F:A1:73 | IPv4: 172.18.22.145 -> 172.18.22.161 | TTL: 64 | Proto: TCP (6)
+   TCP: 53 -> 54738 | Seq: 4173402207 | Ack: 2237919086 | Flags: FA
+
+----------------------------------------------------------------------
+Total IPv4 Packets Captured: 30
+Unencrypted Protocol Alerts: 0
